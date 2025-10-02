@@ -1,0 +1,21 @@
+.btn {
+    background-color: red;
+
+}
+
+.btn:hover {
+    background-color: green;
+    border: none;
+    color: white;
+}
+
+.input:focus {
+    border: 2px solid green;
+    outline: none;
+    box-shadow: o 10px 15px green;
+}
+
+.nav li:nth-child(2) {
+    background-color: green;
+    color: white;
+}
